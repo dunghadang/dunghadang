@@ -18,3 +18,8 @@ Dung Ha Media. Chọn lọc deal tai nghe, đồ công nghệ và đồ mẹ bé
 - Liên hệ: dungha [at] muse [dot] ai
 
 Đi chậm cũng được, miễn là mỗi ngày đều đang tiến về phía trước.
+
+
+## Kênh liên kết
+
+- [Kieu Thuy Media](https://github.com/kieuthuymedia)
