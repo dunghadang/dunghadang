@@ -1,6 +1,8 @@
 # Dung Ha
 
-Dung Ha Media. Chọn lọc deal tai nghe, đồ công nghệ và đồ mẹ bé, ghi rõ giá, phân loại và điều kiện.
+Dung Ha Media. Mình chọn lọc tai nghe, đồ công nghệ và đồ mẹ bé, ghi rõ giá, phân loại và điều kiện. Không nói quá, không giấu điều kiện.
+
+Đi chậm cũng được, miễn là mỗi ngày đều đang tiến về phía trước.
 
 ## Kênh chính thức
 
@@ -18,9 +20,6 @@ Dung Ha Media. Chọn lọc deal tai nghe, đồ công nghệ và đồ mẹ bé
 - [Bluesky](https://bsky.app/profile/dunghadn.bsky.social)
 - [Reddit](https://www.reddit.com/user/dunghadang/)
 - Liên hệ: dungha [at] muse [dot] ai
-
-Đi chậm cũng được, miễn là mỗi ngày đều đang tiến về phía trước.
-
 
 ## Kênh liên kết
 
