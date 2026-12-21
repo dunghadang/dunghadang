@@ -15,6 +15,7 @@ Dung Ha Media. Chọn lọc deal tai nghe, đồ công nghệ và đồ mẹ bé
 - [CodePen](https://codepen.io/dunghadang)
 - [CodeSandbox](https://codesandbox.io/u/dunghadang)
 - [Medium](https://medium.com/@dunghadang)
+- [Bluesky](https://bsky.app/profile/dunghadn.bsky.social)
 - Liên hệ: dungha [at] muse [dot] ai
 
 Đi chậm cũng được, miễn là mỗi ngày đều đang tiến về phía trước.
