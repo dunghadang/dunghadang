@@ -9,6 +9,7 @@ Dung Ha Media. Chọn lọc deal tai nghe, đồ công nghệ và đồ mẹ bé
 - [Trang profile](https://dunghadang.github.io/)
 - [Profile-site Dung Ha Media](https://dunghamedia.github.io/profile-site/)
 - [Netlify](https://dunghamedia.netlify.app/)
+- [Cloudflare Pages](https://dunghamedia.pages.dev/)
 - [DEV.to](https://dev.to/dunghadang)
 - [freeCodeCamp](https://www.freecodecamp.org/dunghadang)
 - [CodePen](https://codepen.io/dunghadang)
