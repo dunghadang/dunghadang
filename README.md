@@ -18,6 +18,7 @@ Dung Ha Media. Mình chọn lọc tai nghe, đồ công nghệ và đồ mẹ b�
 - [CodeSandbox](https://codesandbox.io/u/dunghadang)
 - [Medium](https://medium.com/@dunghadang)
 - [Bluesky](https://bsky.app/profile/dunghadn.bsky.social)
+- [LinkedIn](https://www.linkedin.com/in/dung-ha-58bb28457/)
 - Liên hệ: dungha [at] muse [dot] ai
 
 ## Kênh liên kết
